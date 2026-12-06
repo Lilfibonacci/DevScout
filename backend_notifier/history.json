@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-06T13:24:27.000Z",
-  "count": 660,
+  "lastRun": "2026-12-06T15:02:28.768Z",
+  "count": 661,
   "seenIds": [
     "karlancer_337085",
     "karlancer_337036",
@@ -558,10 +558,12 @@
     "karlancer_338663",
     "karlancer_344704",
     "karlancer_345867",
+    "karlancer_344858",
     "karlancer_344810",
     "karlancer_344757",
     "karlancer_125589",
     "karlancer_125527",
+    "karlancer_345940",
     "karlancer_345939",
     "karlancer_345902",
     "karlancer_345861",
@@ -587,7 +589,6 @@
     "karlancer_344945",
     "karlancer_345042",
     "karlancer_344903",
-    "karlancer_344858",
     "jobvision_1605136",
     "jobvision_1621379",
     "jobvision_1625129",
@@ -661,6 +662,6 @@
     "karlancer_126909",
     "karlancer_126005",
     "karlancer_125642",
-    "karlancer_345940"
+    "karlancer_345973"
   ]
 }
